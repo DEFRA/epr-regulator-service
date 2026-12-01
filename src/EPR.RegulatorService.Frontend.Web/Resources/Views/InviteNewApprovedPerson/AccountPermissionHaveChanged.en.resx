@@ -22,7 +22,7 @@
     <value>Account permissions have changed</value>
   </data>
   <data name="Page.Title" xml:space="preserve">
-    <value>You have removed {0} from {1}. We've sent and email to {2} asking them to apply to be an approved person by creating an account.</value>
+    <value>You have removed {0} from {1}. We've sent an email to {2} asking them to apply to be an approved person by creating an account.</value>
   </data>
   <data name="Page.Heading" xml:space="preserve">
     <value>What you need to do next</value>
